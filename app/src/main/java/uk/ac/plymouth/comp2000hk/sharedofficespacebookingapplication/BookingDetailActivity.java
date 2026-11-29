@@ -1,6 +1,9 @@
 package uk.ac.plymouth.comp2000hk.sharedofficespacebookingapplication;
 
+import android.content.Intent;
 import android.os.Bundle;
+import android.view.View;
+import android.widget.TextView;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
@@ -19,6 +22,24 @@ public class BookingDetailActivity extends AppCompatActivity {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
+        });
+
+        TextView loginTV = findViewById(R.id.foot_login);
+        loginTV.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intent = new Intent(BookingDetailActivity.this, LoginActivity.class);
+                startActivity(intent);
+            }
+        });
+
+        TextView bookingTV = findViewById(R.id.foot_room);
+        bookingTV.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intent = new Intent(BookingDetailActivity.this, RoomActivity.class);
+                startActivity(intent);
+            }
         });
     }
 }

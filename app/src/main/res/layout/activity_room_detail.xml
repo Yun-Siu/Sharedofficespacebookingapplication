@@ -280,7 +280,7 @@
                 android:background="?android:attr/listDivider" />
 
             <TextView
-                android:id="@+id/nav_booking"
+                android:id="@+id/foot_booking"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
