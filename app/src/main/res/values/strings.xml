@@ -6,6 +6,8 @@
     <string name="login_password_hint">Password</string>
     <string name="login_button_string">Login</string>
 
+    <string name="room_date_string">25, Nov, 2026</string>
+
     <string name="foot_login">Login</string>
     <string name="foot_room">Room</string>
     <string name="foot_booking">Booking</string>
