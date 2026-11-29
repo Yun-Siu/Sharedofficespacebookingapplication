@@ -2,4 +2,10 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="dark">#2A2A2A</color>
+
+    <color name="content_card">#F9F5EB</color>
+    <color name="brown">#7B563D</color>
+    <color name="green">#344E41</color>
+    <color name="dark_green">#2D4F3C</color>
 </resources>

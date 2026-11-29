@@ -1,3 +1,13 @@
 <resources>
     <string name="app_name">Shared Office Space Booking Application</string>
+    <string name="app_title">my Shared Space</string>
+
+    <string name="login_username_hint">Username</string>
+    <string name="login_password_hint">Password</string>
+    <string name="login_button_string">Login</string>
+
+    <string name="foot_login">Login</string>
+    <string name="foot_room">Room</string>
+    <string name="foot_booking">Booking</string>
+
 </resources>
