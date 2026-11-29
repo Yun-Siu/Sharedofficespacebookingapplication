@@ -33,11 +33,20 @@ public class BookingDetailActivity extends AppCompatActivity {
             }
         });
 
-        TextView bookingTV = findViewById(R.id.foot_room);
-        bookingTV.setOnClickListener(new View.OnClickListener() {
+        TextView roomTV = findViewById(R.id.foot_room);
+        roomTV.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
                 Intent intent = new Intent(BookingDetailActivity.this, RoomActivity.class);
+                startActivity(intent);
+            }
+        });
+
+        TextView bookingTV = findViewById(R.id.foot_booking);
+        bookingTV.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intent = new Intent(BookingDetailActivity.this, BookingActivity.class);
                 startActivity(intent);
             }
         });
