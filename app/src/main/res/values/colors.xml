@@ -5,7 +5,16 @@
     <color name="dark">#2A2A2A</color>
 
     <color name="content_card">#F9F5EB</color>
+
+    <color name="tan">#E6D2B5</color>
+    <color name="tan_light">#EBD9C1</color>
+
     <color name="brown">#7B563D</color>
+    <color name="light_green">#D9E4D1</color>
     <color name="green">#344E41</color>
     <color name="dark_green">#2D4F3C</color>
+
+    <color name="status_busy">#C62828</color>
+    <color name="status_limited">#F9A825</color>
+    <color name="status_free">#2E7D32</color>
 </resources>
